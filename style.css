@@ -1,0 +1,90 @@
+.d1{
+    
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    background-color: aqua;
+    padding-left: 15rem;
+    padding-right: 15rem;
+    height: 3rem;
+    
+    
+   
+}
+
+h3:hover { 
+    border: 2px solid white;
+    cursor : pointer;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    background-color: chocolate;
+    height: 4rem;
+    align-items: center;
+
+}
+
+body{
+    margin: 0%;
+}
+h1 , h3 {
+    margin: 0%;
+}
+
+.about{
+    align-items: center;
+    justify-content: center;
+    padding-left: 2rem;
+}
+
+.img img{
+
+    
+    width : 700px;
+    height: auto;
+    object-fit: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 15rem;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+
+}
+
+form{
+    border: 2px solid black;
+    justify-content: center;
+    align-items: center;
+    margin: 50px auto;
+    width: 390px;
+    height: 190px;
+    text-align: center;
+    padding-top: 2rem;
+    background-color: chocolate;
+}
+
+label{
+    font-size: larger;
+}
+.op{
+    
+    width: 5rem;
+    height: 2rem;
+}
+
+
+button{ 
+    background-color: aqua;
+    width: 6rem;
+    height:3rem;
+    align-items: center;
+    
+
+}
+
+.summit{
+    padding-top: 2rem;
+}
